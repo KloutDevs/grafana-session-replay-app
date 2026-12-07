@@ -19,7 +19,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: grafana/plugin-actions/build-plugin@567c1dd5fdbfd9439d17dec51b056c4a2d60bd19 # build-plugin/v2.0.2
+      - uses: grafana/plugin-actions/build-plugin@6b74d14679f623ae4574fc42419e7407d5a4fc16 # build-plugin/v2.0.3
         # Uncomment to enable plugin signing
         # (For more info on how to generate the access policy token see https://grafana.com/developers/plugin-tools/publish-a-plugin/sign-a-plugin#generate-an-access-policy-token)
         #with:
